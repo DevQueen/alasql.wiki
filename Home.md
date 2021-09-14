@@ -1,4 +1,4 @@
-# The AlaSQL Wiki
+# The AlaSQL Wiki-AfirstS🅰️ℹ️
 
 * **The [[README]] section actually seeks to be helpful**
 
